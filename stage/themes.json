@@ -1,46 +1,197 @@
 {
   "repos": [
     {
-      "installSize": 3652730,
-      "openIssues": 3,
+      "installSize": 227424,
+      "openIssues": 1,
       "package": {
-        "author": "yck99",
+        "author": "frostime",
         "description": {
-          "default": "Typora onelight and onelight-dark adapted for SiYuan",
-          "zh_CN": "将 Typora 的 onelight 与 onelight-dark 移植到思源笔记"
+          "default": "A Claude-inspired SiYuan theme.",
+          "zh_CN": "一款受 Claude 界面启发的思源笔记主题"
         },
         "displayName": {
-          "default": "onelight"
+          "default": "siyaude",
+          "zh_CN": "砂源"
         },
         "funding": null,
+        "keywords": [
+          "claude",
+          "theme"
+        ],
+        "minAppVersion": "3.1.0",
+        "modes": [
+          "light",
+          "dark"
+        ],
+        "name": "sy-theme-siyaude",
+        "readme": {
+          "default": "README.md",
+          "zh_CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/frostime/sy-theme-siyaude",
+        "version": "0.4.5"
+      },
+      "size": 147683,
+      "stars": 2,
+      "updated": "2026-07-02T18:51:52Z",
+      "url": "frostime/sy-theme-siyaude@c4ebf17abcdf9adaf0fd59f1dd6c93524485198f"
+    },
+    {
+      "installSize": 1459361,
+      "openIssues": 8,
+      "package": {
+        "author": "Roy",
+        "description": {
+          "default": "You said that you grudged eating up this kinda feeling.",
+          "zh_CN": "你说你舍不得吃掉这一种感觉"
+        },
+        "displayName": {
+          "default": "Savor",
+          "zh_CN": "写味"
+        },
+        "funding": {
+          "custom": [
+            "https://afdian.com/a/Savor"
+          ],
+          "github": "",
+          "openCollective": "",
+          "patreon": ""
+        },
         "keywords": null,
         "minAppVersion": "",
         "modes": [
           "light",
           "dark"
         ],
-        "name": "onelight-siyuan",
+        "name": "Savor",
         "readme": {
           "default": "README.md",
           "zh_CN": "README_zh_CN.md"
         },
-        "url": "https://github.com/yck99/onelight-siyuan",
-        "version": "0.1.3"
+        "url": "https://github.com/royc01/notion-theme",
+        "version": "6.2.2"
       },
-      "size": 3609561,
-      "stars": 2,
-      "updated": "2026-06-01T05:20:35Z",
-      "url": "yck99/onelight-siyuan@e4cfd458cc854ed47019233514bc4ebd841c94f4"
+      "size": 1145995,
+      "stars": 137,
+      "updated": "2026-07-02T05:20:18Z",
+      "url": "royc01/notion-theme@25739f03c03047ed3cee808f155a8f0a49815d43"
     },
     {
-      "installSize": 188124,
-      "openIssues": 2,
+      "installSize": 13224303,
+      "openIssues": 29,
+      "package": {
+        "author": "Zuoqiu Yingyi",
+        "description": {
+          "default": "This is a multifunctional dual-mode theme",
+          "zh_CHT": "這是一款多功能雙模式主題",
+          "zh_CN": "这是一款多功能双模式主题"
+        },
+        "displayName": {
+          "default": "Dark+",
+          "zh_CHT": "暗色+",
+          "zh_CN": "暗色+"
+        },
+        "funding": {
+          "custom": [
+            "https://afdian.com/a/zuoqiu",
+            "https://ko-fi.com/zuoqiu"
+          ],
+          "github": "https://github.com/Zuoqiu-Yingyi",
+          "openCollective": "",
+          "patreon": ""
+        },
+        "keywords": [
+          "暗",
+          "黑暗",
+          "暗色",
+          "夜间",
+          "夜間",
+          "夜晚",
+          "黑夜",
+          "dark",
+          "亮",
+          "明亮",
+          "亮色",
+          "日间",
+          "日間",
+          "白天",
+          "light",
+          "多功能",
+          "multifunction"
+        ],
+        "minAppVersion": "3.7.0",
+        "modes": [
+          "dark",
+          "light"
+        ],
+        "name": "Dark+",
+        "readme": {
+          "default": "README.md",
+          "zh_CHT": "README_zh_CN.md",
+          "zh_CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus",
+        "version": "3.0.0"
+      },
+      "size": 9145630,
+      "stars": 149,
+      "updated": "2026-07-01T12:17:00Z",
+      "url": "Zuoqiu-Yingyi/siyuan-theme-dark-plus@d5e8795b2764d3c8085dd529fb86cee1c5cc9d45"
+    },
+    {
+      "installSize": 445737,
+      "openIssues": 4,
+      "package": {
+        "author": "Emptylight",
+        "description": {
+          "default": "Evolved from VSCode Lite, further beautifying the interface.",
+          "zh-CN": "从VSCode Lite中改造而来，进一步美化界面。",
+          "zh-TW": "從VSCode Lite中改造而來，進一步美化界面。"
+        },
+        "displayName": {
+          "default": "VSCode Lite Edit"
+        },
+        "funding": {
+          "custom": [
+            "https://blog.emptylight.cn/sponsor"
+          ],
+          "github": "",
+          "openCollective": "",
+          "patreon": ""
+        },
+        "keywords": [
+          "VSCE",
+          "VSCE主题",
+          "VSCE theme"
+        ],
+        "minAppVersion": "3.7.0",
+        "modes": [
+          "light",
+          "dark"
+        ],
+        "name": "siyuan-vscodelite-edit",
+        "readme": {
+          "default": "README.md",
+          "zh-CN": "README.zh-CN.md",
+          "zh-TW": "README.zh-CN.md"
+        },
+        "url": "https://github.com/emptylight370/siyuan-vscodelite-edit",
+        "version": "3.0.3"
+      },
+      "size": 313869,
+      "stars": 3,
+      "updated": "2026-07-01T11:42:52Z",
+      "url": "emptylight370/siyuan-vscodelite-edit@2b81cf11fe72fdd896e2c8ebc62265d262d5955b"
+    },
+    {
+      "installSize": 300605,
+      "openIssues": 1,
       "package": {
         "author": "QYL",
         "description": {
-          "default": "An ultra-minimalist theme for SiYuan",
-          "zh_CHT": "一款极致簡約的思源筆記主題",
-          "zh_CN": "一款极致简约的思源笔记主题"
+          "default": "A meticulously crafted, production-grade theme",
+          "zh-CN": "精心打磨的毕业级主题",
+          "zh-TW": "精心打磨的畢業級主題"
         },
         "displayName": {
           "default": "Neo"
@@ -54,7 +205,7 @@
           "patreon": ""
         },
         "keywords": [],
-        "minAppVersion": "3.6.5",
+        "minAppVersion": "3.7.0",
         "modes": [
           "light",
           "dark"
@@ -62,49 +213,20 @@
         "name": "Neo",
         "readme": {
           "default": "README.md",
-          "zh_CHT": "README_zh_CHT.md",
-          "zh_CN": "README_zh_CN.md"
+          "zh-CN": "README.zh-CN.md",
+          "zh-TW": "README.zh-TW.md"
         },
         "url": "https://github.com/QYLexpired/Neo",
-        "version": "1.0.15"
+        "version": "1.2.6"
       },
-      "size": 52152,
-      "stars": 8,
-      "updated": "2026-05-31T12:06:33Z",
-      "url": "QYLexpired/Neo@0be449e9538c9babfe95d1dd2e21124cfd539731"
+      "size": 62214,
+      "stars": 12,
+      "updated": "2026-06-30T16:29:21Z",
+      "url": "QYLexpired/Neo@8b96dd15a9164589555b2ebaa389bc9acd6cfa0d"
     },
     {
-      "installSize": 611252,
-      "openIssues": 4,
-      "package": {
-        "author": "UserZYF",
-        "description": {
-          "default": "类OneNote外观主题。"
-        },
-        "displayName": {
-          "default": "OneNote"
-        },
-        "funding": null,
-        "keywords": null,
-        "minAppVersion": "",
-        "modes": [
-          "light"
-        ],
-        "name": "OneNote",
-        "readme": {
-          "default": "README.md"
-        },
-        "url": "https://github.com/chenshinshi/OneNote",
-        "version": "0.32"
-      },
-      "size": 347976,
-      "stars": 6,
-      "updated": "2026-05-16T23:41:32Z",
-      "url": "chenshinshi/OneNote@ee379fc369226bacc76e3b7abfde63c8478cd67f"
-    },
-    {
-      "installSize": 789917,
-      "openIssues": 2,
+      "installSize": 725651,
+      "openIssues": 3,
       "package": {
         "author": "mustakshif",
         "description": {
@@ -139,12 +261,160 @@
           "zh_CN": "README_zh_CN.md"
         },
         "url": "https://github.com/mustakshif/Asri",
-        "version": "3.6.20"
+        "version": "3.7.0"
       },
-      "size": 302743,
-      "stars": 118,
-      "updated": "2026-05-15T13:26:05Z",
-      "url": "mustakshif/Asri@93bd897e388464585a0981873ad9a2904570c829"
+      "size": 295940,
+      "stars": 124,
+      "updated": "2026-06-30T04:51:40Z",
+      "url": "mustakshif/Asri@dc72873ead63422c3ae40f6b81f835002d884b3f"
+    },
+    {
+      "installSize": 4780873,
+      "openIssues": 0,
+      "package": {
+        "author": "Achuan-2",
+        "description": {
+          "default": "Tsundoku is acquiring reading materials but letting them pile up in one&#39;s home without reading them",
+          "zh_CN": "知识的价值并不体现在它的组织和分类形式上，而是体现在它是否能对与你相关的人或事产生影响"
+        },
+        "displayName": {
+          "default": "Tsundoku",
+          "zh_CN": "積読"
+        },
+        "funding": {
+          "custom": [
+            "https://fastly.jsdelivr.net/gh/Achuan-2/PicBed/assets/20241128221208-2024-11-28.png"
+          ],
+          "github": "",
+          "openCollective": "",
+          "patreon": ""
+        },
+        "keywords": null,
+        "minAppVersion": "3.7.0",
+        "modes": [
+          "light",
+          "dark"
+        ],
+        "name": "Tsundoku",
+        "readme": {
+          "default": "README.md",
+          "zh_CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/Achuan-2/siyuan-themes-tsundoku",
+        "version": "2.7.15"
+      },
+      "size": 3542921,
+      "stars": 120,
+      "updated": "2026-06-29T07:10:32Z",
+      "url": "Achuan-2/siyuan-themes-tsundoku@1b00e22941020f77b842b6d7a37dc0e6f536fd1d"
+    },
+    {
+      "installSize": 2112110,
+      "openIssues": 2,
+      "package": {
+        "author": "QYL",
+        "description": {
+          "default": "Deliver an enhanced note-taking experience.",
+          "en": "Deliver an enhanced note-taking experience.",
+          "zh-CN": "带来更丰富的笔记体验",
+          "zh-TW": "帶來更豐富的筆記體驗"
+        },
+        "displayName": {
+          "default": "QYL",
+          "en": "QYL",
+          "zh-CN": "QYL"
+        },
+        "funding": {
+          "custom": [
+            "https://ifdian.net/a/QYLexpired"
+          ],
+          "github": "",
+          "openCollective": "",
+          "patreon": ""
+        },
+        "keywords": [
+          "QYL"
+        ],
+        "minAppVersion": "3.7.0",
+        "modes": [
+          "light",
+          "dark"
+        ],
+        "name": "QYL-theme",
+        "readme": {
+          "default": "README.md",
+          "en": "README.md",
+          "zh-CN": "README.zh-CN.md",
+          "zh-TW": "README.zh-TW.md"
+        },
+        "url": "https://github.com/QYLexpired/QYL-theme",
+        "version": "100.100.101"
+      },
+      "size": 971316,
+      "stars": 128,
+      "updated": "2026-06-27T14:51:48Z",
+      "url": "QYLexpired/QYL-theme@e87e0079014eeb15662c33a80226878897f7869f"
+    },
+    {
+      "installSize": 3652730,
+      "openIssues": 3,
+      "package": {
+        "author": "yck99",
+        "description": {
+          "default": "Typora onelight and onelight-dark adapted for SiYuan",
+          "zh_CN": "将 Typora 的 onelight 与 onelight-dark 移植到思源笔记"
+        },
+        "displayName": {
+          "default": "onelight"
+        },
+        "funding": null,
+        "keywords": null,
+        "minAppVersion": "",
+        "modes": [
+          "light",
+          "dark"
+        ],
+        "name": "onelight-siyuan",
+        "readme": {
+          "default": "README.md",
+          "zh_CN": "README_zh_CN.md"
+        },
+        "url": "https://github.com/yck99/onelight-siyuan",
+        "version": "0.1.3"
+      },
+      "size": 3609561,
+      "stars": 2,
+      "updated": "2026-06-01T05:20:35Z",
+      "url": "yck99/onelight-siyuan@e4cfd458cc854ed47019233514bc4ebd841c94f4"
+    },
+    {
+      "installSize": 611252,
+      "openIssues": 4,
+      "package": {
+        "author": "UserZYF",
+        "description": {
+          "default": "类OneNote外观主题。"
+        },
+        "displayName": {
+          "default": "OneNote"
+        },
+        "funding": null,
+        "keywords": null,
+        "minAppVersion": "",
+        "modes": [
+          "light"
+        ],
+        "name": "OneNote",
+        "readme": {
+          "default": "README.md"
+        },
+        "url": "https://github.com/chenshinshi/OneNote",
+        "version": "0.32"
+      },
+      "size": 347976,
+      "stars": 6,
+      "updated": "2026-05-16T23:41:32Z",
+      "url": "chenshinshi/OneNote@ee379fc369226bacc76e3b7abfde63c8478cd67f"
     },
     {
       "installSize": 1784817,
@@ -206,214 +476,6 @@
       "stars": 4,
       "updated": "2026-05-15T10:57:55Z",
       "url": "chenshinshi/chuizi@1eb240c44a971b34b98fa9382d6747b85a016a97"
-    },
-    {
-      "installSize": 222947,
-      "openIssues": 0,
-      "package": {
-        "author": "frostime",
-        "description": {
-          "default": "A Claude-inspired SiYuan theme.",
-          "zh_CN": "一款受 Claude 界面启发的思源笔记主题"
-        },
-        "displayName": {
-          "default": "siyaude",
-          "zh_CN": "砂源"
-        },
-        "funding": null,
-        "keywords": [
-          "claude",
-          "theme"
-        ],
-        "minAppVersion": "3.1.0",
-        "modes": [
-          "light",
-          "dark"
-        ],
-        "name": "sy-theme-siyaude",
-        "readme": {
-          "default": "README.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/frostime/sy-theme-siyaude",
-        "version": "0.4.3"
-      },
-      "size": 141105,
-      "stars": 2,
-      "updated": "2026-05-14T17:19:08Z",
-      "url": "frostime/sy-theme-siyaude@ad5f165606c8a3bf9c921f8a57c14a0c0b1f1719"
-    },
-    {
-      "installSize": 4780851,
-      "openIssues": 0,
-      "package": {
-        "author": "Achuan-2",
-        "description": {
-          "default": "Tsundoku is acquiring reading materials but letting them pile up in one&#39;s home without reading them",
-          "zh_CN": "知识的价值并不体现在它的组织和分类形式上，而是体现在它是否能对与你相关的人或事产生影响"
-        },
-        "displayName": {
-          "default": "Tsundoku",
-          "zh_CN": "積読"
-        },
-        "funding": {
-          "custom": [
-            "https://fastly.jsdelivr.net/gh/Achuan-2/PicBed/assets/20241128221208-2024-11-28.png"
-          ],
-          "github": "",
-          "openCollective": "",
-          "patreon": ""
-        },
-        "keywords": null,
-        "minAppVersion": "",
-        "modes": [
-          "light",
-          "dark"
-        ],
-        "name": "Tsundoku",
-        "readme": {
-          "default": "README.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/Achuan-2/siyuan-themes-tsundoku",
-        "version": "2.7.14"
-      },
-      "size": 3543143,
-      "stars": 118,
-      "updated": "2026-05-08T12:29:26Z",
-      "url": "Achuan-2/siyuan-themes-tsundoku@af929d97569a814d495f4946d77d0d4f180b30d2"
-    },
-    {
-      "installSize": 2294725,
-      "openIssues": 1,
-      "package": {
-        "author": "QYL",
-        "description": {
-          "default": "Deliver an enhanced note-taking experience.",
-          "en_US": "Deliver an enhanced note-taking experience.",
-          "zh_CHT": "帶來更豐富的筆記體驗",
-          "zh_CN": "带来更丰富的笔记体验"
-        },
-        "displayName": {
-          "default": "QYL",
-          "en_US": "QYL",
-          "zh_CN": "QYL"
-        },
-        "funding": {
-          "custom": [
-            "https://ifdian.net/a/QYLexpired"
-          ],
-          "github": "",
-          "openCollective": "",
-          "patreon": ""
-        },
-        "keywords": [
-          "QYL"
-        ],
-        "minAppVersion": "",
-        "modes": [
-          "light",
-          "dark"
-        ],
-        "name": "QYL-theme",
-        "readme": {
-          "default": "README.md",
-          "en_US": "README.md",
-          "zh_CHT": "README_zh_CHT.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/QYLexpired/QYL-theme",
-        "version": "99.99.99"
-      },
-      "size": 1005083,
-      "stars": 131,
-      "updated": "2026-05-02T03:19:18Z",
-      "url": "QYLexpired/QYL-theme@a1fcd2c745e53c4839ed0c94fdca9feb00bc7bde"
-    },
-    {
-      "installSize": 1605872,
-      "openIssues": 4,
-      "package": {
-        "author": "Roy",
-        "description": {
-          "default": "You said that you grudged eating up this kinda feeling.",
-          "zh_CN": "你说你舍不得吃掉这一种感觉"
-        },
-        "displayName": {
-          "default": "Savor",
-          "zh_CN": "写味"
-        },
-        "funding": {
-          "custom": [
-            "https://afdian.com/a/Savor"
-          ],
-          "github": "",
-          "openCollective": "",
-          "patreon": ""
-        },
-        "keywords": null,
-        "minAppVersion": "",
-        "modes": [
-          "light",
-          "dark"
-        ],
-        "name": "Savor",
-        "readme": {
-          "default": "README.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/royc01/notion-theme",
-        "version": "6.1.9"
-      },
-      "size": 1218415,
-      "stars": 135,
-      "updated": "2026-04-20T01:48:58Z",
-      "url": "royc01/notion-theme@00f4c9eeb97087710dc3288de1058240fc269ad8"
-    },
-    {
-      "installSize": 460476,
-      "openIssues": 4,
-      "package": {
-        "author": "Emptylight",
-        "description": {
-          "default": "Evolved from VSCode Lite, further beautifying the interface.",
-          "zh_CHT": "從VSCode Lite中改造而來，進一步美化界面。",
-          "zh_CN": "从VSCode Lite中改造而来，进一步美化界面。"
-        },
-        "displayName": {
-          "default": "VSCode Lite Edit"
-        },
-        "funding": {
-          "custom": [
-            "https://blog.emptylight.cn/sponsor"
-          ],
-          "github": "",
-          "openCollective": "",
-          "patreon": ""
-        },
-        "keywords": [
-          "VSCE",
-          "VSCE主题",
-          "VSCE theme"
-        ],
-        "minAppVersion": "3.4.1",
-        "modes": [
-          "light",
-          "dark"
-        ],
-        "name": "siyuan-vscodelite-edit",
-        "readme": {
-          "default": "README.md",
-          "zh_CHT": "README_zh_CN.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/emptylight370/siyuan-vscodelite-edit",
-        "version": "2.7.8"
-      },
-      "size": 334166,
-      "stars": 3,
-      "updated": "2026-04-10T07:21:52Z",
-      "url": "emptylight370/siyuan-vscodelite-edit@28acbe8359b8c9bb0c7c749818bbe93717d55a13"
     },
     {
       "installSize": 772123,
@@ -978,68 +1040,6 @@
       "stars": 0,
       "updated": "2025-02-08T07:56:47Z",
       "url": "ChaosPainter-pjz/SiYuan_FeishuStyle@e078d96778815afec77374e686ae5e2afb9901ba"
-    },
-    {
-      "installSize": 13262780,
-      "openIssues": 29,
-      "package": {
-        "author": "Zuoqiu Yingyi",
-        "description": {
-          "default": "This is a multifunctional dual-mode theme",
-          "zh_CHT": "這是一款多功能雙模式主題",
-          "zh_CN": "这是一款多功能双模式主题"
-        },
-        "displayName": {
-          "default": "Dark+",
-          "zh_CHT": "暗色+",
-          "zh_CN": "暗色+"
-        },
-        "funding": {
-          "custom": [
-            "https://afdian.com/a/zuoqiu",
-            "https://ko-fi.com/zuoqiu"
-          ],
-          "github": "",
-          "openCollective": "",
-          "patreon": ""
-        },
-        "keywords": [
-          "暗",
-          "黑暗",
-          "暗色",
-          "夜间",
-          "夜間",
-          "夜晚",
-          "黑夜",
-          "dark",
-          "亮",
-          "明亮",
-          "亮色",
-          "日间",
-          "日間",
-          "白天",
-          "light",
-          "多功能",
-          "multifunction"
-        ],
-        "minAppVersion": "3.1.17",
-        "modes": [
-          "dark",
-          "light"
-        ],
-        "name": "Dark+",
-        "readme": {
-          "default": "README.md",
-          "zh_CHT": "README_zh_CN.md",
-          "zh_CN": "README_zh_CN.md"
-        },
-        "url": "https://github.com/Zuoqiu-Yingyi/siyuan-theme-dark-plus",
-        "version": "2.0.4"
-      },
-      "size": 9140483,
-      "stars": 149,
-      "updated": "2025-01-14T13:43:44Z",
-      "url": "Zuoqiu-Yingyi/siyuan-theme-dark-plus@9ad6363d7a65651990629313f84869708d836b29"
     },
     {
       "installSize": 722584,
